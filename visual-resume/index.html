@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="一页式视觉简历模板，使用 Markdown 维护内容，支持在线展示与打印 PDF。"
+    >
+    <meta name="theme-color" content="#f5f7fb">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='64' height='64' rx='12' fill='%23172033'/%3E%3Cpath d='M18 18h28v6H18zm0 13h22v5H18zm0 12h16v5H18z' fill='%23ffffff'/%3E%3Ccircle cx='45' cy='45' r='8' fill='%232563eb'/%3E%3C/svg%3E">
+    <title>Visual Resume Template | 一页式视觉简历</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="resume-app" id="resumeApp" data-state="loading" aria-live="polite">
+      <div class="resume-toolbar" aria-label="Resume actions">
+        <p class="template-label">Markdown Visual Resume</p>
+        <button class="print-action" type="button" data-print-resume>
+          打印 / 保存 PDF
+        </button>
+      </div>
+
+      <div class="resume-shell">
+        <aside class="profile-panel" id="profilePanel" hidden>
+          <div class="profile-mark" data-profile-initials aria-hidden="true">VR</div>
+          <p class="availability" data-profile-availability hidden></p>
+          <h1 data-profile-name></h1>
+          <p class="role-line" data-profile-role></p>
+          <p class="summary-line" data-profile-summary></p>
+          <div class="tag-list" data-profile-tags hidden></div>
+          <div class="contact-list" data-profile-contact hidden></div>
+        </aside>
+
+        <section class="resume-body" id="resumeBody">
+          <div class="loading-state" data-loading-state>
+            <span class="loading-dot" aria-hidden="true"></span>
+            <p>正在读取 resume.md</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
